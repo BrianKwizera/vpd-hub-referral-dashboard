@@ -1,0 +1,15 @@
+# Secrets: ONA token and form links
+.Renviron
+
+# Raw ONA exports (supervisors' names and phone numbers)
+data/vpd_hub_*_tool_*.csv
+
+# Deployment records and local notes
+rsconnect/
+CLAUDE.md
+.claude/
+
+# R / editor clutter
+.Rhistory
+.RData
+.Rproj.user/

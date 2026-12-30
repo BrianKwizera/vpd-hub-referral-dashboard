@@ -1,0 +1,4 @@
+# Rename this file to  .Renviron  (keep it private, never share it)
+ONA_API_TOKEN=paste_your_ona_api_token_here
+DISTRICT_URL=https://<server>/api/v1/data/<DISTRICT_FORM_ID>.csv
+FACILITY_URL=https://<server>/api/v1/data/<FACILITY_FORM_ID>.csv
